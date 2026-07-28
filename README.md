@@ -22,3 +22,13 @@ El sistema simula un proceso seguro de autenticación mediante:
 ## Objetivo
 
 Aplicar buenas prácticas de seguridad web utilizando control de versiones durante el desarrollo del proyecto.
+## Historial de versiones
+
+### Versión 1.0
+- Creación del proyecto SecureLoginWeb.
+
+### Versión 1.1
+- Corrección de la estructura del proyecto.
+
+### Versión 1.2
+- Inicio del desarrollo en la rama develop.
