@@ -1,3 +1,7 @@
+/* ==========================
+   ESTILOS GENERALES
+========================== */
+
 *{
     margin:0;
     padding:0;
@@ -19,6 +23,10 @@ body{
 
 }
 
+/* ==========================
+   PÁGINA PRINCIPAL
+========================== */
+
 .container{
 
     width:600px;
@@ -35,7 +43,7 @@ body{
 
 }
 
-h1{
+.container h1{
 
     color:#1e3a8a;
 
@@ -43,7 +51,7 @@ h1{
 
 }
 
-p{
+.container p{
 
     margin-bottom:15px;
 
@@ -76,9 +84,14 @@ p{
     background:#1d4ed8;
 
 }
+
+/* ==========================
+   LOGIN
+========================== */
+
 .login-container{
 
-    width:400px;
+    width:420px;
 
     background:white;
 
@@ -100,7 +113,7 @@ p{
 
 }
 
-label{
+.login-container label{
 
     display:block;
 
@@ -110,7 +123,8 @@ label{
 
 }
 
-input{
+.login-container input[type="text"],
+.login-container input[type="password"]{
 
     width:100%;
 
@@ -122,7 +136,43 @@ input{
 
     border-radius:8px;
 
+    font-size:15px;
+
 }
+
+/* ==========================
+   RECORDAR USUARIO
+========================== */
+
+.remember{
+
+    display:flex;
+
+    align-items:center;
+
+    margin-top:15px;
+
+    gap:10px;
+
+}
+
+.remember input{
+
+    width:auto;
+
+}
+
+.remember label{
+
+    margin:0;
+
+    font-weight:normal;
+
+}
+
+/* ==========================
+   BOTÓN
+========================== */
 
 button{
 
@@ -143,6 +193,8 @@ button{
     font-size:16px;
 
     cursor:pointer;
+
+    transition:.3s;
 
 }
 

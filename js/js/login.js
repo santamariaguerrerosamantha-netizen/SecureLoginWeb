@@ -1,3 +1,5 @@
+let intentos = 0;
+
 document
 .getElementById("loginForm")
 .addEventListener("submit", function(e){
@@ -10,27 +12,29 @@ document
     const password =
         document.getElementById("password").value;
 
- if (!validarPassword(password)) {
+    if(usuario==="admin" && password==="Admin123*"){
 
-    alert(
-        "La contraseña no cumple las políticas de seguridad.\n\n" +
-        "Debe contener:\n" +
-        "• Mínimo 8 caracteres\n" +
-        "• Una letra mayúscula\n" +
-        "• Una letra minúscula\n" +
-        "• Un número\n" +
-        "• Un carácter especial"
-    );
+        intentos = 0;
 
-    return;
-}
+        window.location.href="otp.html";
 
-if (usuario === "admin" && password === "Admin123*") {
+    }else{
 
-    window.location.href = "otp.html";
+        intentos++;
 
-} else {
+        if(intentos>=3){
 
-    alert("Usuario o contraseña incorrectos.");
+            alert("Cuenta bloqueada temporalmente por demasiados intentos.");
 
-}
+            return;
+
+        }
+
+        alert(
+            "Usuario o contraseña incorrectos.\n\n" +
+            "Intento " + intentos + " de 3."
+        );
+
+    }
+
+});
